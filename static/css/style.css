@@ -341,12 +341,12 @@ body {
 
 /* --- Hero Section --- */
 .hero-section {
-    min-height: 100vh;
+    min-height: 82vh; /* Reduced from 100vh to fit the shorter layout tightly and reduce the gap */
     display: flex;
     align-items: center;
     position: relative;
     padding-top: 100px;
-    padding-bottom: 60px;
+    padding-bottom: 20px; /* Reduced from 60px */
 }
 
 .hero-container {
@@ -1419,5 +1419,10 @@ body {
 
 .flow-node-purple:hover {
     filter: drop-shadow(0 0 10px rgba(188, 19, 254, 0.3));
+}
+
+/* Reduce top padding specifically for the main projects section to bring it closer to the hero section */
+#projects {
+    padding-top: 20px;
 }
 
