@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swarnim Bhadale | Flight Software, Autonomy &amp; AI Researcher</title>
+    <!-- Modern Typography from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@200;300;400;600&family=Syne:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body class="dark-theme">
+    <!-- Glowing background elements for aesthetic modern vibe -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-bracket">&lt;</span>Swarnim<span class="logo-bracket">/&gt;</span>
+            </a>
+            <nav class="desktop-nav">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#publications" class="nav-link">Publications</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="menu-icon-open"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="menu-icon-close" style="display: none;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Panel -->
+    <div class="mobile-nav-overlay">
+        <nav class="mobile-nav">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#projects" class="mobile-nav-link">Projects</a>
+            <a href="#experience" class="mobile-nav-link">Experience</a>
+            <a href="#publications" class="mobile-nav-link">Publications</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </nav>
+    </div>
+
+    <main class="content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <div class="hero-text-content">
+                    <div class="badge fade-in">Autonomy, Flight Software &amp; AI Researcher</div>
+                    <h1 class="hero-title fade-in-up">
+                        Swarnim <span class="gradient-text">Bhadale</span>
+                    </h1>
+                    <h2 class="hero-subtitle fade-in-up delay-1">
+                        B.Tech Computer Science @ PCCOE
+                    </h2>
+                    <p class="hero-description fade-in-up delay-2">
+                        I am an avid researcher specializing in **Computer Vision, Edge Computation, and Artificial Intelligence for aerospace applications**. I design guided flight control systems, GPS-denied autonomous drone navigation suites, and high-resolution satellite imagery analysis pipelines.
+                    </p>
+                    <div class="hero-actions fade-in-up delay-3">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View Engineering Work</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="arrow-icon"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                    </div>
+                    <div class="hero-socials fade-in-up delay-4">
+                        <a href="https://www.linkedin.com/in/swarnim-bhadale" target="_blank" rel="noopener noreferrer" class="social-link" title="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" title="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                        </a>
+                        <a href="mailto:swarnimbhadale@gmail.com" class="social-link" title="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in">
+                    <!-- Profile Portrait Image Container -->
+                    <div class="profile-image-card">
+                        <img src="/static/img/swar.jpg" alt="Swarnim Bhadale" class="profile-img">
+                    </div>
+                    <!-- Mock IDE Card -->
+                    <div class="visual-card">
+                        <div class="card-dots">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                        </div>
+                        <pre class="code-editor"><code><span class="token-keyword">class</span> <span class="token-class">AutonomyResearcher</span>:
+    <span class="token-keyword">def</span> <span class="token-method">__init__</span>(<span class="token-self">self</span>):
+        <span class="token-self">self</span>.name = <span class="token-string">"Swarnim Bhadale"</span>
+        <span class="token-self">self</span>.focus = <span class="token-string">"Aerospace, Vision &amp; GNC"</span>
+        <span class="token-self">self</span>.hw_targets = [
+            <span class="token-string">"Jetson Orin"</span>, <span class="token-string">"Pixhawk"</span>,
+            <span class="token-string">"Vicharak Axon"</span>, <span class="token-string">"Raspberry Pi"</span>
+        ]
+
+    <span class="token-keyword">def</span> <span class="token-method">code_and_deliver</span>(<span class="token-self">self</span>):
+        <span class="token-keyword">return</span> <span class="token-string">"⚡ Real-time Edge Autonomy"</span></code></pre>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down-indicator">
+                <a href="#projects" aria-label="Scroll down to projects">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="bounce"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">GNC &amp; AI Systems</span>
+                    <h2 class="section-title">Key Engineering Projects</h2>
+                    <p class="section-subtitle">A showcase of advanced computer vision pipelines, guidance algorithms, and flight software architectures.</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: Satellite Imagery Change Detection -->
+                    <article class="project-card project-card-interactive" data-project="satellite-change">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                            </div>
+                            <span class="tag">Collegiate Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Satellite Change Detection</h3>
+                            <p class="project-desc">Developed Siamese ViT and GAN pipelines for multi-temporal satellite change detection on roads/buildings. Unified SuperPoint &amp; LightGlue feature matching to align image pairs. Preserved spatial CRS metadata using Rasterio and TorchGeo, deploying ONNX Runtime quantization for memory-constrained, sliding-window inference.</p>
+                            <div class="project-tags">
+                                <span class="tag">PyTorch</span>
+                                <span class="tag">Siamese ViT</span>
+                                <span class="tag">GANs</span>
+                                <span class="tag">TorchGeo</span>
+                                <span class="tag">ONNX Runtime</span>
+                            </div>
+                            <div class="project-flow-cta">
+                                <span>View Architectural Flow</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="cta-icon"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Active Fin-Controlled Rocket -->
+                    <article class="project-card project-card-interactive" data-project="rocket-rocketry">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                            </div>
+                            <span class="tag">Team Anantam</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Fin-Controlled GPS Rocket</h3>
+                            <p class="project-desc">Researched and built control systems for a small-scale model rocket to maintain heading using real-time Inertial sensors and GPS telemetry. Developed dead reckoning flight path logic by fusing INS and GPS systems for robust heading holds.</p>
+                            <div class="project-tags">
+                                <span class="tag">GNC</span>
+                                <span class="tag">Sensor Fusion</span>
+                                <span class="tag">INS / GPS</span>
+                                <span class="tag">Dead Reckoning</span>
+                                <span class="tag">Rocketry</span>
+                            </div>
+                            <div class="project-flow-cta">
+                                <span>View Architectural Flow</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="cta-icon"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Autonomous Drone Obstacle Avoidance -->
+                    <article class="project-card project-card-interactive" data-project="drone-avoidance">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                            </div>
+                            <span class="tag">Autonomous Systems</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Drone Avoidance &amp; Target Detection</h3>
+                            <p class="project-desc">Developed custom perception and navigation algorithms enabling an autonomous UAV platform to dynamically avoid obstacles and identify mission-critical targets in real-time during execution.</p>
+                            <div class="project-tags">
+                                <span class="tag">Computer Vision</span>
+                                <span class="tag">Obstacle Avoidance</span>
+                                <span class="tag">PX4</span>
+                                <span class="tag">Autonomy</span>
+                            </div>
+                            <div class="project-flow-cta">
+                                <span>View Architectural Flow</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="cta-icon"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: State-Driven Flight Software -->
+                    <article class="project-card project-card-interactive" data-project="flight-software">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                            </div>
+                            <span class="tag">State Machines</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">State-Driven Flight Software &amp; Estimators</h3>
+                            <p class="project-desc">Engineered state-machine flight controllers using real-time sensor feedback for unguided rockets, flight-validated to a peak altitude of 300m. Implemented 6-DoF trajectory estimators using MATLAB and Simulink.</p>
+                            <div class="project-tags">
+                                <span class="tag">6-DoF</span>
+                                <span class="tag">MATLAB</span>
+                                <span class="tag">Simulink</span>
+                                <span class="tag">State Machines</span>
+                                <span class="tag">Telemetry</span>
+                            </div>
+                            <div class="project-flow-cta">
+                                <span>View Architectural Flow</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="cta-icon"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Technical Exposure Section -->
+        <section id="experience" class="experience-section section-padding scroll-reveal">
+            <div class="container experience-grid-layout">
+                <!-- Column 1: Industry Experience -->
+                <div class="experience-column">
+                    <div class="section-header" style="text-align: left; margin-bottom: 40px;">
+                        <span class="section-tag">Professional History</span>
+                        <h2 class="section-title">Industry &amp; Leadership</h2>
+                    </div>
+                    <div class="timeline">
+                        <!-- Fligen Systems -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">Jan 2026 - Jun 2026</span>
+                                <h3 class="timeline-title">Research Intern (Flight Software &amp; Autonomy)</h3>
+                                <h4 class="timeline-company">FLIGEN SYSTEMS PVT LTD</h4>
+                                <p class="timeline-desc" style="margin-bottom: 8px;">
+                                    Worked on NVIDIA Jetson, Raspberry Pi, Pixhawk (PX4), ROS, PyTorch, and ONNX to advance drone autonomy:
+                                </p>
+                                <ul style="list-style-type: square; padding-left: 20px; color: var(--text-secondary); font-size: 0.95rem;">
+                                    <li><strong>GPS-Denied Navigation</strong>: Fused LIDAR-SLAM, Optical Flow, and Visual Inertial Odometry to achieve indoor collision avoidance.</li>
+                                    <li><strong>Vision Positioning (VPS)</strong>: Deployed SuperPoint + LightGlue neural networks on Jetson Orin Nano via ONNX for real-time onboard pose matching.</li>
+                                    <li><strong>Companion Stack</strong>: Ported core flight stacks to Vicharak Axon Indian companion computers.</li>
+                                    <li><strong>Low-Level Drivers</strong>: Wrote real-time hardware device drivers and flight autonomy layers.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- Team Anantam Leadership -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2022 - Present</span>
+                                <h3 class="timeline-title">Operations Director / Head of Automation</h3>
+                                <h4 class="timeline-company">Team Anantam, PCCOE</h4>
+                                <ul style="list-style-type: square; padding-left: 20px; color: var(--text-secondary); font-size: 0.95rem;">
+                                    <li>Designed state-based flight software for unguided experimental rockets up to 1000m.</li>
+                                    <li>Developed 3D flight trajectory simulators, telemetry parsers, and automated launch controllers.</li>
+                                    <li>Drafted organizational checklists, safety guidelines, and SOPs for PDR/CDR rocket design reviews.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: Tech Exposure & Education -->
+                <div class="credentials-column">
+                    <div class="section-header" style="text-align: left; margin-bottom: 40px;">
+                        <span class="section-tag">Competencies</span>
+                        <h2 class="section-title">Technical Exposure</h2>
+                    </div>
+
+                    <!-- Skills Category 1: Autonomous Systems -->
+                    <div style="margin-bottom: 24px;">
+                        <h4 style="font-family: var(--font-heading); color: var(--accent-cyan); font-size: 1rem; margin-bottom: 10px;">Autonomous Systems</h4>
+                        <div class="skills-flex">
+                            <span class="skill-pill">PX4 / Pixhawk</span>
+                            <span class="skill-pill">Lidar-SLAM</span>
+                            <span class="skill-pill">Visual Inertial Odometry</span>
+                            <span class="skill-pill">ROS</span>
+                            <span class="skill-pill">Optical Flow</span>
+                            <span class="skill-pill">Sensor Fusion</span>
+                            <span class="skill-pill">GPS-Denied GNC</span>
+                            <span class="skill-pill">Drone Swarms</span>
+                        </div>
+                    </div>
+
+                    <!-- Skills Category 2: AI / ML & Geospatial -->
+                    <div style="margin-bottom: 24px;">
+                        <h4 style="font-family: var(--font-heading); color: var(--accent-purple); font-size: 1rem; margin-bottom: 10px;">AI/ML &amp; Geospatial</h4>
+                        <div class="skills-flex">
+                            <span class="skill-pill">Computer Vision</span>
+                            <span class="skill-pill">PyTorch</span>
+                            <span class="skill-pill">SuperPoint &amp; LightGlue</span>
+                            <span class="skill-pill">Edge AI Deployment</span>
+                            <span class="skill-pill">ONNX &amp; TensorRT</span>
+                            <span class="skill-pill">Satellite Imagery Analysis</span>
+                            <span class="skill-pill">Feature Recognition</span>
+                        </div>
+                    </div>
+
+                    <!-- Skills Category 3: Hardware & Programming -->
+                    <div style="margin-bottom: 32px;">
+                        <h4 style="font-family: var(--font-heading); color: var(--text-primary); font-size: 1rem; margin-bottom: 10px;">Hardware &amp; Languages</h4>
+                        <div class="skills-flex">
+                            <span class="skill-pill">NVIDIA Jetson Orin</span>
+                            <span class="skill-pill">Vicharak Axon</span>
+                            <span class="skill-pill">Raspberry Pi</span>
+                            <span class="skill-pill">C++</span>
+                            <span class="skill-pill">Python</span>
+                            <span class="skill-pill">MATLAB &amp; Simulink</span>
+                            <span class="skill-pill">IsaacSim</span>
+                            <span class="skill-pill">Real-Time Linux</span>
+                        </div>
+                    </div>
+
+                    <!-- Education Mini Block -->
+                    <div class="skills-block" style="background: rgba(255, 255, 255, 0.02); border-color: rgba(255, 255, 255, 0.04);">
+                        <h3 class="skills-title" style="margin-bottom: 12px;">Education</h3>
+                        <div style="margin-bottom: 12px;">
+                            <span style="font-weight: 600; font-size: 0.95rem; display: block; color: var(--text-primary);">Pimpri Chinchwad College of Engineering (PCCOE)</span>
+                            <span style="font-size: 0.85rem; color: var(--accent-cyan);">B.Tech Computer Science Engineering (2022 - 2026)</span>
+                        </div>
+                        <div style="margin-bottom: 12px;">
+                            <span style="font-weight: 500; font-size: 0.9rem; display: block; color: var(--text-secondary);">APJ College of Science and Commerce</span>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">12th Grade, Wakad, Pune</span>
+                        </div>
+                        <div>
+                            <span style="font-weight: 500; font-size: 0.9rem; display: block; color: var(--text-secondary);">Coppell High School</span>
+                            <span style="font-size: 0.8rem; color: var(--text-muted);">10th Grade, Dallas, Texas, USA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Publications & Awards Section -->
+        <section id="publications" class="projects-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Research &amp; Certifications</span>
+                    <h2 class="section-title">Publications &amp; Achievements</h2>
+                    <p class="section-subtitle">Published research articles, community outreach, and special awards.</p>
+                </div>
+
+                <div class="projects-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                    <!-- Publication 1 -->
+                    <article class="project-card" style="padding: 24px;">
+                        <span class="timeline-date" style="margin-bottom: 10px;">Research Publication</span>
+                        <h3 class="project-title" style="font-size: 1.15rem; margin-bottom: 8px;">Personalized Backup &amp; Storage</h3>
+                        <p class="project-desc" style="font-size: 0.9rem; margin-bottom: 12px;">Developed completely private and lightweight local cloud storage model based on the Vicharak Axon edge platform.</p>
+                        <span class="badge" style="margin-bottom: 0; font-size: 0.75rem; background: rgba(188, 19, 254, 0.08); border-color: rgba(188, 19, 254, 0.15); color: var(--accent-purple);">🏆 Best Paper Award (Security Track, Abhinav 2K26)</span>
+                    </article>
+
+                    <!-- Publication 2 -->
+                    <article class="project-card" style="padding: 24px;">
+                        <span class="timeline-date" style="margin-bottom: 10px;">Machine Learning Research</span>
+                        <h3 class="project-title" style="font-size: 1.15rem; margin-bottom: 8px;">ML Student Dropout Detection</h3>
+                        <p class="project-desc" style="font-size: 0.9rem; margin-bottom: 12px;">Designed a predictive machine-learning neural model on educational data aggregates to flag at-risk dropout cases for early academic interventions.</p>
+                    </article>
+
+                    <!-- Publication 3 -->
+                    <article class="project-card" style="padding: 24px;">
+                        <span class="timeline-date" style="margin-bottom: 10px;">Network Security Research</span>
+                        <h3 class="project-title" style="font-size: 1.15rem; margin-bottom: 8px;">DDoS Mitigation via ML Analysis</h3>
+                        <p class="project-desc" style="font-size: 0.9rem; margin-bottom: 12px;">Designed an active, real-time response pipeline utilizing anomaly classifiers to detect and mitigate DDoS attacks, improving overall network resilience.</p>
+                    </article>
+                </div>
+
+                <!-- Certs and Volunteer list inside Publications tab -->
+                <div class="experience-grid-layout" style="margin-top: 60px; gap: 40px;">
+                    <div class="cert-card" style="flex: 1;">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="award-icon"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">FIRST LEGO League Judge &amp; COMET Volunteer</h3>
+                            <span class="cert-org" style="display: block;">Certified by FIRST, USA - Organised and judged FLL robotics events, mentoring youth in STEM.</span>
+                        </div>
+                    </div>
+                    <div class="cert-card" style="flex: 1;">
+                        <div class="cert-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="award-icon"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                        </div>
+                        <div class="cert-info">
+                            <h3 class="cert-title">Languages Exposure</h3>
+                            <span class="cert-org" style="display: block;"><strong>Fluent in:</strong> English, German (A1 Certified), Hindi, Marathi. Backed by international schooling in the UK and USA.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery & Milestones Section -->
+        <section id="gallery" class="projects-section section-padding scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Visual Timeline</span>
+                    <h2 class="section-title">Gallery &amp; Milestones</h2>
+                    <p class="section-subtitle">Moments from rocket launch operations, field autonomy testing, and professional award distributions.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Gallery Item 1: Rocket Prep Photo -->
+                    <div class="gallery-item" data-media-type="image" data-src="/static/img/rocket-prep.jpg">
+                        <div class="gallery-thumbnail">
+                            <img src="/static/img/rocket-prep.jpg" alt="Team Anantam Prep" class="gallery-thumbnail-img">
+                            <span class="gallery-media-tag">Photo</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">Team Anantam Launch Prep</h3>
+                            <p class="gallery-item-desc">Swarnim (second from right) and the rocketry operations crew preparing experimental solid-motor payloads for launch.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 2: Ready on the Launchpad Photo -->
+                    <div class="gallery-item" data-media-type="image" data-src="/static/img/rocket-before-launch.jpg">
+                        <div class="gallery-thumbnail">
+                            <img src="/static/img/rocket-before-launch.jpg" alt="Ready on Launchpad" class="gallery-thumbnail-img">
+                            <span class="gallery-media-tag">Photo</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">Minutes Before Ignition</h3>
+                            <p class="gallery-item-desc">Group portrait of the entire Team Anantam crew standing in the field next to the fully assembled, vertically mounted rocket on its launchpad just moments before launch.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 3: Actual Rocket Launch Video -->
+                    <div class="gallery-item" data-media-type="video" data-src="/static/img/rocket-1.mp4" data-thumb-time="27.5">
+                        <div class="gallery-thumbnail">
+                            <video class="gallery-thumbnail-video" src="/static/img/rocket-1.mp4#t=27.5" preload="metadata" muted playsinline></video>
+                            <div class="gallery-media-placeholder">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gallery-icon"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                            </div>
+                            <span class="gallery-media-tag">Video</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">Experimental Rocket Lift-Off</h3>
+                            <p class="gallery-item-desc">Spectacular on-field flight footage capturing the countdown, high-thrust ignition, dramatic lift-off, and vertical ascent of the team's custom experimental rocket.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 4: Software Pre-Launch Check Video -->
+                    <div class="gallery-item" data-media-type="video" data-src="/static/img/software-precheck.mov" data-thumb-time="1.0">
+                        <div class="gallery-thumbnail">
+                            <video class="gallery-thumbnail-video" src="/static/img/software-precheck.mov#t=1.0" preload="metadata" muted playsinline></video>
+                            <div class="gallery-media-placeholder">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gallery-icon"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                            </div>
+                            <span class="gallery-media-tag">Video</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">Software Pre-Flight Validation</h3>
+                            <p class="gallery-item-desc">On-field footage of Swarnim verifying telemetry, ground station configurations, and flight software parameters on his laptop before ignition.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 5: Launchpad Setup Video -->
+                    <div class="gallery-item" data-media-type="video" data-src="/static/img/launch-prep-video.mov" data-thumb-time="1.0">
+                        <div class="gallery-thumbnail">
+                            <video class="gallery-thumbnail-video" src="/static/img/launch-prep-video.mov#t=1.0" preload="metadata" muted playsinline></video>
+                            <div class="gallery-media-placeholder">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gallery-icon"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                            </div>
+                            <span class="gallery-media-tag">Video</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">Launchpad Field Setup</h3>
+                            <p class="gallery-item-desc">On-field footage of Team Anantam calibrating the launch guide rod and aligning flight telemetry trackers prior to ignition.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 6: Rocket Prep Video -->
+                    <div class="gallery-item" data-media-type="video" data-src="/static/img/rocket-launch.mov" data-thumb-time="1.0">
+                        <div class="gallery-thumbnail">
+                            <video class="gallery-thumbnail-video" src="/static/img/rocket-launch.mov#t=1.0" preload="metadata" muted playsinline></video>
+                            <div class="gallery-media-placeholder">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gallery-icon"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+                            </div>
+                            <span class="gallery-media-tag">Video</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">Team Rocketry Operations</h3>
+                            <p class="gallery-item-desc">Raw footage of the rocketry crew conducting final system pre-checks and launchpad pre-flight configurations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 3: Prize Distribution -->
+                    <div class="gallery-item" data-media-type="image" data-src="/static/img/gallery-award.jpg">
+                        <div class="gallery-thumbnail">
+                            <img src="/static/img/gallery-award.jpg" alt="Abhinav 2K26 Award Ceremony" class="gallery-thumbnail-img">
+                            <span class="gallery-media-tag">Photo</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">Abhinav 2K26 Award Ceremony</h3>
+                            <p class="gallery-item-desc">Swarnim (2nd from left) receiving the Best Paper Award at the Abhinav 2K26 young professional conference for his edge-computing private cloud backup design.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 5: Rocket Avionics System -->
+                    <div class="gallery-item" data-media-type="image" data-src="/static/img/rocket-avionics.jpg">
+                        <div class="gallery-thumbnail">
+                            <img src="/static/img/rocket-avionics.jpg" alt="Rocket Avionics" class="gallery-thumbnail-img">
+                            <span class="gallery-media-tag">Photo</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">Custom Rocket Avionics Bay</h3>
+                            <p class="gallery-item-desc">Close-up of your custom integrated flight computer bay, showcasing an ESP32 microcontroller, SD telemetry logger, solid-state sensors, and relays.</p>
+                        </div>
+                    </div>
+
+                    <!-- Gallery Item 5: FLL Mentoring / Outreach -->
+                    <div class="gallery-item" data-media-type="image" data-src="/static/img/gallery-fll.jpg">
+                        <div class="gallery-thumbnail">
+                            <div class="gallery-media-placeholder">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gallery-icon"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            </div>
+                            <span class="gallery-media-tag">Photo</span>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3 class="gallery-item-title">FIRST LEGO League Outreach</h3>
+                            <p class="gallery-item-desc">Judging robotics tournaments and mentoring local school students in mechanical design and teamwork.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lightbox Modal container -->
+        <div id="lightbox-modal" class="lightbox-modal">
+            <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+            <div class="lightbox-content">
+                <!-- Media will be dynamically injected here by JS -->
+            </div>
+            <div class="lightbox-caption-text">
+                <h3></h3>
+                <p></p>
+            </div>
+        </div>
+
+        <!-- Architectural Flow Modal container -->
+        <div id="flow-modal" class="flow-modal">
+            <div class="flow-modal-container">
+                <button class="flow-modal-close" aria-label="Close flow modal" id="flow-modal-close-btn">&times;</button>
+                <div class="flow-modal-header">
+                    <span class="flow-modal-tag">System Architecture</span>
+                    <h3 class="flow-modal-title" id="flow-title">Project Architecture</h3>
+                    <p class="flow-modal-subtitle" id="flow-subtitle">Data processing and control execution flow pipeline</p>
+                </div>
+                <div class="flow-modal-body" id="flow-body">
+                    <!-- Flow diagram inline SVGs will be dynamically injected here by JS -->
+                </div>
+                <div class="flow-modal-footer">
+                    <span>💡 Interactive Viewport: Hover over key blocks to focus subsystems. Drag/scroll horizontally on small screens.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding scroll-reveal">
+            <div class="container contact-container">
+                <div class="contact-info-block">
+                    <div class="section-header">
+                        <span class="section-tag">Open for Opportunities</span>
+                        <h2 class="section-title">Let's Build Together</h2>
+                        <p class="section-subtitle">I am actively seeking full-time roles and R&amp;D opportunities in GNC Engineering, Flight Software, and Edge AI. If you're hiring, looking to collaborate on autonomous systems, or want to discuss aerospace innovation — let's connect!</p>
+                    </div>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <span class="icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </span>
+                            <div class="contact-text">
+                                <span class="contact-label">Email</span>
+                                <a href="mailto:swarnimbhadale@gmail.com" class="contact-link">swarnimbhadale@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.79 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            </span>
+                            <div class="contact-text">
+                                <span class="contact-label">Phone</span>
+                                <a href="tel:+917208197015" class="contact-link">+91 72081 97015</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </span>
+                            <div class="contact-text">
+                                <span class="contact-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/swarnim-bhadale" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/swarnim-bhadale</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="footer-copy">&copy; 2026 Swarnim Bhadale. All rights reserved.</p>
+            <p class="footer-design">Designed &amp; Built with ⚡ &amp; FastAPI</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notifications container -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
