@@ -1421,13 +1421,18 @@ body {
     filter: drop-shadow(0 0 10px rgba(188, 19, 254, 0.3));
 }
 
-/* Reduce top/bottom padding specifically for the main projects section and experience section to bring them closer together */
+/* Reduce top/bottom padding specifically for the main projects section, experience section, and publications section to bring them closer together */
 #projects {
     padding-top: 20px;
     padding-bottom: 30px; /* Reduced from 100px */
 }
 
 #experience {
+    padding-top: 30px; /* Reduced from 100px */
+    padding-bottom: 30px; /* Reduced from 100px */
+}
+
+#publications {
     padding-top: 30px; /* Reduced from 100px */
 }
 
