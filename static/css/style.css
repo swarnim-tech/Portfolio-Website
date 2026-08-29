@@ -1421,8 +1421,13 @@ body {
     filter: drop-shadow(0 0 10px rgba(188, 19, 254, 0.3));
 }
 
-/* Reduce top padding specifically for the main projects section to bring it closer to the hero section */
+/* Reduce top/bottom padding specifically for the main projects section and experience section to bring them closer together */
 #projects {
     padding-top: 20px;
+    padding-bottom: 30px; /* Reduced from 100px */
+}
+
+#experience {
+    padding-top: 30px; /* Reduced from 100px */
 }
 
