@@ -1431,3 +1431,26 @@ body {
     padding-top: 30px; /* Reduced from 100px */
 }
 
+/* --- Technical Section Dividers (Concept 1: Guidance Reticle) --- */
+.section-divider-reticle {
+    position: relative;
+    height: 1px;
+    width: 100%;
+    max-width: var(--container-max);
+    margin: 40px auto;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.05) 15%, rgba(255, 255, 255, 0.05) 85%, transparent);
+}
+
+.section-divider-reticle::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(45deg);
+    width: 6px;
+    height: 6px;
+    background: var(--accent-cyan);
+    box-shadow: 0 0 10px var(--accent-cyan), 0 0 20px rgba(0, 243, 255, 0.5);
+    border: 1px solid var(--bg-primary);
+}
+
