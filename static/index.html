@@ -228,6 +228,139 @@
                             </div>
                         </div>
                     </article>
+
+                    <!-- Section Divider inside grid (Stretches full-width) -->
+                    <div style="grid-column: 1 / -1; margin-top: 48px; margin-bottom: 12px; display: flex; align-items: center; justify-content: center; width: 100%;">
+                        <div style="width: 100px; height: 1px; background: linear-gradient(90deg, transparent, var(--accent-cyan)); margin-right: 16px;"></div>
+                        <h3 style="font-family: var(--font-heading); font-size: 1.4rem; color: var(--accent-cyan); font-weight: 600; text-transform: uppercase; letter-spacing: 2px;">Collegiate Projects</h3>
+                        <div style="width: 100px; height: 1px; background: linear-gradient(90deg, var(--accent-cyan), transparent); margin-left: 16px;"></div>
+                    </div>
+
+                    <!-- Project 6: Satellite Imagery Change Detection System -->
+                    <article class="project-card project-card-interactive" data-project="satellite-change">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                            </div>
+                            <span class="tag">Collegiate Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Satellite Imagery Change Detection</h3>
+                            <ul style="list-style-type: disc; padding-left: 16px; margin-bottom: 16px; color: var(--text-secondary); font-size: 0.9rem;">
+                                <li>Developed Siamese ViT and GAN pipelines for multi-temporal satellite change detection on roads and buildings.</li>
+                                <li>Integrated SuperPoint and LightGlue feature matching to align image pairs and eliminate alignment errors.</li>
+                                <li>Applied radiometric and histogram normalization to remove false positives from lighting and seasonal changes.</li>
+                                <li>Processed high-resolution GeoTIFF imagery using Rasterio and TorchGeo while preserving spatial CRS metadata.</li>
+                                <li>Engineered sliding-window tile inference to process multi-gigabyte satellite imagery within memory constraints.</li>
+                                <li>Fine-tuned GAN discriminators to sharpen coarse ViT segmentation masks and refine complex structural edges.</li>
+                                <li>Optimized model deployment using ONNX Runtime quantization to accelerate inference processing speed, evaluating with mIoU and Precision/Recall.</li>
+                            </ul>
+                            <div class="project-tags">
+                                <span class="tag">Siamese ViT / GAN</span>
+                                <span class="tag">SuperPoint / LightGlue</span>
+                                <span class="tag">Rasterio / TorchGeo</span>
+                                <span class="tag">ONNX Runtime</span>
+                                <span class="tag">mIoU Benchmarks</span>
+                            </div>
+                            <div class="project-flow-cta">
+                                <span>View Architectural Flow</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="cta-icon"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 7: Active Fin-Controlled Rocket with GPS Guidance -->
+                    <article class="project-card project-card-interactive" data-project="rocket-rocketry">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                            </div>
+                            <span class="tag">TEAM ANANTAM @PCCOE</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Fin-Controlled GPS Rocket</h3>
+                            <p class="project-desc">Researched and built control systems for a small-scale model rocket to maintain heading using real-time Inertial sensors and GPS telemetry. Developed dead reckoning flight path logic by fusing INS and GPS systems for robust heading holds.</p>
+                            <div class="project-tags">
+                                <span class="tag">INS / GPS</span>
+                                <span class="tag">Dead Reckoning</span>
+                                <span class="tag">Telemetry holding</span>
+                                <span class="tag">GNC Control</span>
+                                <span class="tag">Telemetry</span>
+                            </div>
+                            <div class="project-flow-cta">
+                                <span>View Architectural Flow</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="cta-icon"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 8: Autonomous Drone Obstacle Avoidance & Target Detection -->
+                    <article class="project-card project-card-interactive" data-project="drone-avoidance">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                            </div>
+                            <span class="tag">Collegiate Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Autonomous Drone Obstacle Avoidance</h3>
+                            <p class="project-desc">Developed perception and navigation algorithms enabling an autonomous drone to avoid obstacles and identify critical targets autonomously during mission execution.</p>
+                            <div class="project-tags">
+                                <span class="tag">Autonomous Systems</span>
+                                <span class="tag">Target Detection</span>
+                                <span class="tag">Obstacle Avoidance</span>
+                                <span class="tag">PX4 Autonomy</span>
+                            </div>
+                            <div class="project-flow-cta">
+                                <span>View Architectural Flow</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="cta-icon"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 9: Altitude & Orientation Estimator (6-DoF Suite) -->
+                    <article class="project-card">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                            </div>
+                            <span class="tag">Collegiate Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Altitude &amp; Orientation Estimator</h3>
+                            <p class="project-desc">Implemented state estimation software for high-speed ballistic trajectory tracking and 6-DoF orientation estimation utilizing MATLAB and Simulink mathematical environments.</p>
+                            <div class="project-tags">
+                                <span class="tag">6-DoF Suite</span>
+                                <span class="tag">MATLAB</span>
+                                <span class="tag">Simulink</span>
+                                <span class="tag">State Estimation</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 10: State-Driven Flight Software -->
+                    <article class="project-card project-card-interactive" data-project="flight-software">
+                        <div class="project-header">
+                            <div class="project-icon-box">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="project-icon"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+                            </div>
+                            <span class="tag">Collegiate Project</span>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">State-Driven Flight Software</h3>
+                            <p class="project-desc">Built a state-machine flight controller using real-time sensor feedback for unguided rockets, flight-validated to a peak altitude of 300m.</p>
+                            <div class="project-tags">
+                                <span class="tag">State Machine</span>
+                                <span class="tag">Flight Controller</span>
+                                <span class="tag">RTOS Failsafe</span>
+                                <span class="tag">Sensor Reading</span>
+                            </div>
+                            <div class="project-flow-cta">
+                                <span>View Architectural Flow</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="cta-icon"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                            </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
