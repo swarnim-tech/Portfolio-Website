@@ -9,7 +9,7 @@ def test_read_index():
     assert response.status_code == 200
     assert "Swarnim" in response.text
     assert "<!DOCTYPE html>" in response.text
-    assert "Autonomy, Flight Software &amp; AI Researcher" in response.text
+    assert "Autonomous Systems &amp; AI Engineer" in response.text
     assert 'id="gallery"' in response.text
     assert "Gallery &amp; Milestones" in response.text
     assert "rocket-1.mp4" in response.text
