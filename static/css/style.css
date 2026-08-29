@@ -1434,6 +1434,16 @@ body {
 
 #publications {
     padding-top: 15px; /* Reduced from 30px to tighten further */
+    padding-bottom: 15px; /* Reduced from 100px to bring closer to gallery */
+}
+
+#gallery {
+    padding-top: 15px; /* Reduced from 100px to bring closer to publications */
+    padding-bottom: 15px; /* Reduced from 100px to bring closer to contact */
+}
+
+#contact {
+    padding-top: 15px; /* Reduced from 100px to bring closer to gallery */
 }
 
 /* --- Technical Section Dividers (Concept 1: Guidance Reticle) --- */
