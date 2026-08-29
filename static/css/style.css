@@ -1429,11 +1429,11 @@ body {
 
 #experience {
     padding-top: 30px; /* Reduced from 100px */
-    padding-bottom: 30px; /* Reduced from 100px */
+    padding-bottom: 15px; /* Reduced from 30px to tighten further */
 }
 
 #publications {
-    padding-top: 30px; /* Reduced from 100px */
+    padding-top: 15px; /* Reduced from 30px to tighten further */
 }
 
 /* --- Technical Section Dividers (Concept 1: Guidance Reticle) --- */
