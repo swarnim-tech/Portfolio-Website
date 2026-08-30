@@ -42,7 +42,14 @@ D:\Swarnim-Portfolio\
 
 ## 📦 Getting Started
 
-### 1. Installation & Environment Sync
+### 1. Repository Setup & Cloning
+Clone the private repository from GitHub:
+```bash
+git clone https://github.com/sambhadale-code/swarnim-portfolio.git
+cd swarnim-portfolio
+```
+
+### 2. Installation & Environment Sync
 This project is configured using modern standard `pyproject.toml` schemas. You can use the high-performance package manager [uv](https://github.com/astral-sh/uv) or standard Python virtual environments.
 
 **Using `uv` (Recommended)**:
@@ -63,7 +70,7 @@ python -m venv .venv
 pip install -e .
 ```
 
-### 2. Run the Development Server
+### 3. Run the Development Server
 Start the local server with hot reloading:
 ```powershell
 # Direct invocation
@@ -71,11 +78,24 @@ Start the local server with hot reloading:
 ```
 Once started, navigate to **`http://127.0.0.1:8000`** in your favorite browser.
 
-### 3. Run Automated Tests
+### 4. Run Automated Tests
 Execute the unit tests using `pytest`:
 ```powershell
 .venv\Scripts\pytest
 ```
+
+---
+
+## 🛠️ Contribution & Commit Conventions
+
+When contributing to this repository, please match the existing structured commit message conventions used in the commit history:
+
+* **`feat:`** / **`config:`**: Introducing new features, layout changes, or initial structure configs (e.g. `feat: Set Autonomous Systems & AI Engineer...`).
+* **`bugfix:`**: Resolving bugs or functional errors (e.g. `bugfix: Resolve iPhone projects section rendering lag...`).
+* **`style:`**: Styling tweaks, color adjustments, or timeline updates (e.g. `style: Add technical management, SOPs...`).
+* **`test:`**: Adding or updating automated backend or DOM unit tests (e.g. `test: Update tagline assertion to check...`).
+* **`docs:`**: Modifying or extending documentation (e.g. `docs: Create GEMINI.md...`).
+* **`chore:`**: Cleaning dependencies, logs, or miscellaneous project tasks.
 
 ---
 
