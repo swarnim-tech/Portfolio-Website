@@ -15,6 +15,7 @@ A highly optimized, modern Single Page Application (SPA) developer portfolio for
 * **Testing Suite**: [pytest](https://docs.pytest.org/) for backend route integrity and DOM verification.
 * **Hosting Platform**: [Vercel](https://vercel.com) (production builds routed automatically via `vercel.json` and static re-writes).
 * **Registrar**: [Namecheap](https://namecheap.com) (advanced DNS records mapping `76.76.21.21` and `cname.vercel-dns.com`).
+* **VCS & Remote**: Private GitHub Repository (`https://github.com/sambhadale-code/swarnim-portfolio`).
 
 ### Codebase Architecture:
 ```text
@@ -100,6 +101,17 @@ When extending, refactoring, or optimizing this codebase, always adhere strictly
     ```
 
 ### 4. Git & Version Control Guidelines
+* **Structured Commit Prefixes**: Future commits must strictly align with the established repository prefix standards:
+  * `feat:` / `config:` (new features, layouts, configurations)
+  * `bugfix:` (functional or browser-rendering bug resolutions)
+  * `style:` (styling sheets, content, timeline edits)
+  * `test:` (automated route/assert test additions)
+  * `docs:` (markdown README, GEMINI instruction updates)
+  * `chore:` (dependency or task updates)
 * **Surgical Commits**: Modify only the specific files required for the task. Avoid unnecessary refactoring or formatting of unrelated code.
 * **No Spontaneous Staging**: Never run global staging commands like `git add .` or `git add -A`. Explicitly stage changed assets (e.g., `git add static/js/app.js`).
 * **Deployment Sync**: Verify Vercel routing (`vercel.json`) remains functional after making route modifications in `main.py`.
+
+### 5. Namecheap & Vercel Domain Administration
+* **ICANN Alerts**: If the domain displays an `ALERT: VERIFY CONTACTS` in Namecheap, it requires clicking "VERIFY CONTACTS" to resend the validation email and verifying it via the registrar inbox (`sambhadale@gmail.com`). This is critical because failure to verify domain contacts suspends DNS.
+* **DNS Records**: Standard advanced DNS maps `@` (A record) to `76.76.21.21` and `www` (CNAME) to `cname.vercel-dns.com.`.

@@ -964,6 +964,10 @@ body {
         flex-direction: column;
         align-items: center;
     }
+
+    .hero-description {
+        text-align: left;
+    }
     
     .hero-visual {
         justify-content: center;
