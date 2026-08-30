@@ -77,6 +77,13 @@ function initMobileMenu() {
 function initScrollReveal() {
     const revealElements = document.querySelectorAll('.scroll-reveal');
     
+    // Auto-reveal elements on touch or mobile/tablet devices to prevent iOS Safari IntersectionObserver bugs
+    const isTouchOrMobile = 'ontouchstart' in window || navigator.maxTouchPoints > 0 || window.innerWidth <= 1024;
+    if (isTouchOrMobile) {
+        revealElements.forEach(element => element.classList.add('active'));
+        return;
+    }
+    
     if ('IntersectionObserver' in window) {
         const revealObserver = new IntersectionObserver((entries, observer) => {
             entries.forEach(entry => {
@@ -650,6 +657,9 @@ function initFlowModal() {
  * resetting back to a precise static thumbnail timestamp when mouse leaves.
  */
 function initGalleryHoverPlay() {
+    // Disable hover-to-play on touch devices to avoid double-loading videos and iOS performance issues
+    if ('ontouchstart' in window || navigator.maxTouchPoints > 0) return;
+
     const galleryItems = document.querySelectorAll('.gallery-item[data-media-type="video"]');
     
     galleryItems.forEach(item => {

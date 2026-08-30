@@ -224,6 +224,7 @@ body {
 .main-header.scrolled {
     padding: 14px 0;
     background: rgba(7, 7, 10, 0.85);
+    -webkit-backdrop-filter: blur(12px);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
@@ -303,6 +304,7 @@ body {
     width: 100%;
     height: 100vh;
     background: rgba(7, 7, 10, 0.98);
+    -webkit-backdrop-filter: blur(15px);
     backdrop-filter: blur(15px);
     z-index: 90;
     display: flex;
@@ -491,6 +493,7 @@ body {
     display: flex;
     flex-direction: column;
     height: 100%;
+    -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
     transition: var(--transition-smooth);
 }
@@ -619,6 +622,7 @@ body {
     border: 1px solid var(--card-border);
     border-radius: 12px;
     padding: 24px;
+    -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
 }
 
@@ -665,6 +669,7 @@ body {
     display: flex;
     align-items: center;
     gap: 16px;
+    -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
 }
 
@@ -908,6 +913,16 @@ body {
     transform: translateY(0);
 }
 
+/* Disable scroll-reveal animations on mobile, tablet, and touch screens (max-width: 1024px or pointer: coarse)
+   to prevent iOS Safari IntersectionObserver bugs and guarantee instant section visibility on mobile devices. */
+@media (max-width: 1024px), (pointer: coarse) {
+    .scroll-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+}
+
 /* CSS-only animation utility classes for initial load */
 .fade-in {
     animation: fadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -1025,6 +1040,7 @@ body {
     overflow: hidden;
     position: relative;
     cursor: pointer;
+    -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
     transition: var(--transition-smooth);
     display: flex;
@@ -1099,6 +1115,7 @@ body {
     left: 12px;
     background: rgba(7, 7, 10, 0.8);
     border: 1px solid rgba(255, 255, 255, 0.06);
+    -webkit-backdrop-filter: blur(4px);
     backdrop-filter: blur(4px);
     padding: 3px 10px;
     border-radius: 6px;
@@ -1160,6 +1177,7 @@ body {
     width: 100%;
     height: 100%;
     background: rgba(4, 4, 6, 0.96);
+    -webkit-backdrop-filter: blur(20px);
     backdrop-filter: blur(20px);
     z-index: 1000;
     display: flex;
@@ -1270,6 +1288,7 @@ body {
     width: 100%;
     height: 100%;
     background: rgba(4, 4, 6, 0.95);
+    -webkit-backdrop-filter: blur(20px);
     backdrop-filter: blur(20px);
     z-index: 1010; /* Ensures it sits above header & normal lightbox */
     display: flex;
