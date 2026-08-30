@@ -88,30 +88,49 @@ Feel free to customize this portfolio with your actual content:
 
 ---
 
-## ☁️ Vercel Deployment & Domain Configuration
+## ☁️ Vercel Deployment & Namecheap Domain Configuration
 
-This portfolio is configured for zero-overhead, production-ready hosting on [Vercel](https://vercel.com). Because the project uses FastAPI alongside static assets, Vercel routes traffic correctly using the configuration defined in `vercel.json`.
+This portfolio is configured for zero-overhead, production-ready hosting on [Vercel](https://vercel.com) integrated with [Namecheap](https://www.namecheap.com) for custom domain administration. Because the backend runs on FastAPI alongside responsive assets, Vercel maps and routes traffic correctly using the configuration in `vercel.json`.
 
 ### 🌐 Domain Settings & DNS Setup
 
-As configured in the Vercel console, the site handles domains through the following structure:
+To connect your Namecheap domain (**`swarnimbhadale.com`**) to your Vercel deployment:
 
-1. **Production Primary Domain (`www.swarnimbhadale.com`)**:
-   - Status: **Valid Configuration** ✅
-   - Type: Active production domain serving the main portfolio content.
-   - **DNS Requirement**: A `CNAME` record mapping `www` to `cname.vercel-dns.com` in your domain registrar's panel.
+1. **Access Advanced DNS in Namecheap**:
+   - Log in to your Namecheap Dashboard, navigate to the **Domain List** tab, and click the **Manage** button next to `swarnimbhadale.com`.
+   - Go to the **Advanced DNS** tab at the top.
 
-2. **Redirect Root Domain (`swarnimbhadale.com`)**:
-   - Status: Configured with a `308 permanent redirect` forwarding all traffic to the canonical `www.swarnimbhadale.com` domain.
-   - **DNS Requirement**: To resolve the *"DNS Change Recommended"* warning, ensure that an **`A Record`** is created on your registrar's side with host `@` pointing to Vercel's global IP: **`76.76.21.21`** (or delegate DNS management directly to Vercel Nameservers).
+2. **Configure Host Records**:
+   - Delete any default records (like default parking pages or parking CNAMEs) under the **Host Records** list and add these two entries:
+     
+     | Type | Host | Value | TTL |
+     | :--- | :--- | :--- | :--- |
+     | **A Record** | `@` | `76.76.21.21` | Automatic |
+     | **CNAME Record** | `www` | `cname.vercel-dns.com.` | Automatic |
 
-3. **Development/Fallback Domain (`swarnim-portfolio-ruby.vercel.app`)**:
-   - Status: **Valid Configuration** ✅
-   - Serves as the canonical Vercel-allocated secure deployment domain.
+3. **Vercel Routing Behavior**:
+   - **`www.swarnimbhadale.com`**: Set as the **Primary Production Domain** in Vercel (serves the live website securely via HTTPS).
+   - **`swarnimbhadale.com`** (Apex): Configured in Vercel to issue a `308 permanent redirect` forwarding apex traffic dynamically to the `www` subdomain.
+   - **`swarnim-portfolio-ruby.vercel.app`**: Standard secure allocated Vercel fallback domain.
+
+---
+
+### ⚠️ URGENT: Namecheap contact verification Alert
+
+As seen in the Namecheap dashboard status under **Domain List**, the domain might display an **`ALERT`** badge indicating **`VERIFY CONTACTS`**. 
+
+* **Why this occurs**: ICANN regulations mandate email address verification for all new or updated domain registrations within 15 days.
+* **Risk**: If contact verification is neglected, **Namecheap will suspend your domain DNS**, making the website completely inaccessible, even if your DNS records are correct.
+* **How to fix**: 
+  1. Click **VERIFY CONTACTS** next to your domain in Namecheap to resend the verification email.
+  2. Search your email inbox (e.g., `sambhadale@gmail.com`) for a confirmation email from Namecheap (usually from `support@namecheap.com` or `donotreply@namecheap-registrar.com`).
+  3. Click the verification link inside the email to immediately clear the alert and keep your domain active.
+
+---
 
 ### 🔄 Deployment Pipeline
 
-Once your DNS settings are mapped correctly on your registrar:
-1. Every time you push a commit to the remote repository (e.g., `git push origin main`), Vercel automatically detects the change, triggers a new production build, and deploys it.
-2. The deployment runs in seconds, updating your site live on the custom domains instantly.
+Once your DNS changes and contact verification are completed:
+1. Every time you push a commit to your remote repository (`git push origin main`), Vercel automatically detects the change, triggers a production build, and deploys it.
+2. The deployment updates your site live across `www.swarnimbhadale.com` in seconds.
 
